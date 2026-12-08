@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Politique de confidentialité — Monetio</title>
+<meta name="description" content="Données budgétaires chiffrées localement, exports et partage volontaire, publicité et permissions de Monetio.">
+<style>
+  :root { --bleu:#0d6efd; --texte:#1b1f24; --gris:#5c6672; --bord:#e4e8ec; --fond:#fff; }
+  @media (prefers-color-scheme: dark) {
+    :root { --texte:#e6eaef; --gris:#9aa4b0; --bord:#2a3038; --fond:#14181d; }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin:0; padding:0 20px 80px;
+    font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    color:var(--texte); background:var(--fond);
+  }
+  main { max-width:720px; margin:0 auto; }
+  header { padding:56px 0 28px; border-bottom:1px solid var(--bord); margin-bottom:36px; }
+  h1 { font-size:1.9rem; line-height:1.25; margin:0 0 10px; letter-spacing:-.02em; }
+  h2 { font-size:1.12rem; margin:38px 0 10px; letter-spacing:-.01em; }
+  h3 { font-size:1rem; margin:24px 0 8px; }
+  p, li { color:var(--texte); }
+  .maj { color:var(--gris); font-size:.92rem; margin:0; }
+  .cle {
+    border-left:3px solid var(--bleu); background:rgba(13,110,253,.06);
+    padding:16px 18px; border-radius:0 8px 8px 0; margin:28px 0;
+  }
+  .cle p { margin:0; }
+  dl { margin:0; }
+  dt { color:var(--gris); font-size:.88rem; text-transform:uppercase; letter-spacing:.04em; margin-top:14px; }
+  dd { margin:2px 0 0; }
+  table { border-collapse:collapse; width:100%; margin:16px 0; font-size:.94rem; }
+  th, td { text-align:left; padding:8px 10px; border-bottom:1px solid var(--bord); vertical-align:top; }
+  th { color:var(--gris); font-weight:600; font-size:.86rem; text-transform:uppercase; letter-spacing:.03em; }
+  .wrap { overflow-x:auto; }
+  code { font-size:.9em; background:rgba(127,127,127,.14); padding:1px 5px; border-radius:4px; }
+  footer { margin-top:56px; padding-top:24px; border-top:1px solid var(--bord); color:var(--gris); font-size:.9rem; }
+  a { color:var(--bleu); }
+</style>
+</head>
+<body>
+<main>
+<h1>Politique de confidentialité — Monetio</h1>
+<p><strong>Dernière mise à jour : 8 décembre 2026</strong></p>
+<p class="maj"><a href="en.html" hreflang="en" lang="en">English version</a></p>
+<h2>Qui sommes-nous</h2>
+<p>Monetio est une application de gestion budgétaire familiale éditée par :</p>
+<ul><li>Éditeur et responsable du traitement : <strong>Salamandre Studio</strong> (éditeur indépendant de l&#x27;application Monetio)</li><li>Email de contact : <strong>contact.salamandrestudio+monetio@gmail.com</strong></li></ul>
+<h2>Stockage local et transferts choisis</h2>
+<p>Vos comptes, montants, catégories, notes et favoris sont conservés dans les coffres chiffrés de l’application, sur votre appareil. Le coach et la reconnaissance de texte des reçus fonctionnent sur l’appareil. Monetio ne fournit pas vos données budgétaires au SDK publicitaire et ne dispose pas d’un serveur central de comptes.</p>
+<p>Vous pouvez toutefois transmettre vos données volontairement : export vers le fournisseur de fichiers choisi (par exemple Google Drive), partage d’un rapport, transfert QR ou synchronisation d’un espace avec un autre appareil sur le réseau local. Le destinataire et les applications de partage que vous choisissez peuvent alors recevoir les données concernées. Les sections suivantes décrivent ces usages.</p>
+<h3>1. La publicité</h3>
+<p>Monetio prévoit une <strong>bannière publicitaire</strong> en bas de l&#x27;écran, fournie par <strong>Google AdMob</strong>, dans les versions où la publicité est configurée et autorisée. Les versions internes sans identifiants AdMob de production désactivent les demandes d&#x27;annonces. Les paragraphes suivants décrivent les versions avec publicité.</p>
+<p>Pour afficher ces annonces, le module publicitaire de Google lit l&#x27;<strong>identifiant publicitaire de votre appareil</strong> (un numéro réattribuable que vous pouvez réinitialiser ou supprimer dans les réglages Android, section Confidentialité), ainsi que des informations techniques usuelles : modèle d&#x27;appareil, système, langue, adresse IP approximative. Ces éléments sont <strong>partagés avec Google et ses partenaires publicitaires</strong> à des fins de publicité et de mesure.</p>
+<p><strong>Aucune de vos données financières n&#x27;est transmise au module publicitaire.</strong> Il ne lit ni vos comptes, ni vos montants, ni vos catégories : Monetio ne les lui donne pas. Aucun montant ni libellé financier n’est ajouté aux requêtes publicitaires par Monetio.</p>
+<p><strong>Votre consentement.</strong> En Europe, au Royaume-Uni et en Suisse, l&#x27;application vous présente un formulaire de consentement <strong>avant le premier affichage d&#x27;une annonce</strong>, conformément au RGPD. Vous pouvez le rouvrir et modifier votre choix à tout moment, lorsque cette option est requise : <strong>Réglages → Confidentialité publicitaire</strong>. L’affichage d’annonces dépend des choix recueillis et de l’autorisation renvoyée par le SDK UMP de Google. Un refus ne garantit pas l’affichage d’annonces non personnalisées. Les versions internes sans identifiants AdMob de production n’initialisent pas le SDK publicitaire.</p>
+<p><strong>Le Premium sans publicité.</strong> La version gratuite peut afficher des annonces. Le Premium est un abonnement renouvelable mensuel ou annuel, dont le prix et la période sont affichés par Google Play avant validation. Le module publicitaire ne démarre pas lorsque le droit Premium est reconnu. Si vous vous abonnez pendant une session où le SDK était déjà initialisé, Monetio arrête les nouvelles demandes d’annonces ; cela ne retire pas rétroactivement les données déjà traitées par Google. La publicité peut reprendre à la fin du droit Premium selon votre consentement. Un éventuel ancien achat à vie demeure reconnu sans nouveau paiement.</p>
+<h3>2. La sauvegarde Android et Google Drive</h3>
+<p>La sauvegarde automatique Android <strong>n&#x27;inclut pas les coffres financiers Monetio</strong> : les comptes, montants, transactions, enveloppes et espaces restent sur ce téléphone et ne sont pas restaurés automatiquement sur un nouvel appareil. Android peut conserver des préférences techniques, mais pas votre historique financier.</p>
+<p>Pour changer de téléphone, utilisez <strong>Réglages → Données et sauvegardes → Sauvegarde complète</strong>. Monetio produit un fichier chiffré protégé par le mot de passe que vous choisissez. Le sélecteur de fichiers Android vous laisse ensuite choisir un emplacement local ou Google Drive si celui-ci est installé et disponible. Monetio ne reçoit pas vos identifiants Google et ne gère pas votre Drive directement. Conservez le mot de passe : sans lui, le fichier ne peut pas être importé.</p>
+<h3>3. Le paiement</h3>
+<p>Les abonnements Premium sont traités par <strong>Google Play</strong>. Les tarifs prévus pour la zone euro sont 1,99 € par mois ou 14,99 € par an. Le prix localisé et les conditions affichés par Play font foi. L’abonnement se renouvelle jusqu’à résiliation dans Google Play ; une résiliation conserve l’accès jusqu’à la fin de la période payée selon le statut renvoyé par Play.</p>
+<p>Monetio ne reçoit pas vos coordonnées de paiement. Elle reçoit les informations techniques d’achat nécessaires à la reconnaissance et à l’acquittement du droit. Un cache local du statut et de sa dernière vérification autorise temporairement l’usage Premium hors ligne, au maximum 72 heures après une vérification positive. Une vérification en ligne est ensuite nécessaire. Un ancien achat à vie reconnu est conservé séparément. Ces préférences n’incluent pas de données bancaires.</p>
+<p>La connexion bancaire automatique n’est pas incluse dans le Premium actuel.</p>
+<h2>Comment vos données sont protégées</h2>
+<p>Elles sont enregistrées dans le <strong>dossier privé de l&#x27;application</strong>. Les coffres financiers sont chiffrés localement en AES-GCM avec une clé Android Keystore liée à cet appareil. Android isole également ce dossier des autres applications et chiffre le stockage de l&#x27;appareil au repos.</p>
+<p>Cette clé locale ne voyage pas dans Android Auto Backup : une copie restaurée sur un autre téléphone ne pourrait pas être ouverte. C&#x27;est pourquoi l&#x27;export chiffré par mot de passe est la voie prévue pour un changement d&#x27;appareil. Monetio ne contient <strong>aucun numéro de carte, aucun identifiant bancaire et aucun mot de passe bancaire</strong> demandé par Monetio. Les notes libres et les fichiers que vous importez peuvent néanmoins contenir les informations que vous y placez. Le verrou biométrique/PIN protège l’accès à l’interface ; la clé du coffre n’est pas conditionnée à une authentification biométrique à chaque déchiffrement.</p>
+<h2>Données traitées localement</h2>
+<p>L&#x27;application stocke sur votre appareil uniquement : vos comptes, cartes, transactions, enveloppes budgétaires, objectifs d&#x27;épargne, paiements récurrents et planifiés que vous saisissez ; votre préférence de langue ; et l&#x27;indicateur signalant que l&#x27;achat a été effectué.</p>
+<h2>Partage volontaire entre appareils</h2>
+<p>Le partage d’un espace utilise une connexion sur le réseau local et un contenu chiffré. Le QR d’invitation contient les informations nécessaires pour rejoindre ce partage : présentez-le uniquement aux personnes autorisées. Arrêtez le partage lorsqu’il n’est plus nécessaire. Les données fusionnées sont ensuite conservées dans le coffre de chaque appareil participant.</p>
+<p>Le transfert par QR d’une sauvegarde est protégé par le mot de passe choisi lors de l’export. Les exports JSON en clair, CSV et PDF ne sont pas chiffrés. Monetio vous en avertit avant leur export ou partage. Les rapports PDF temporaires anciens sont supprimés du cache lors d’une nouvelle génération après 24 heures ; Android peut aussi vider ce cache. Les copies enregistrées ailleurs restent sous votre contrôle.</p>
+<h2>Permissions</h2>
+<p>Les permissions présentes dans l&#x27;application, telles qu&#x27;on les relève sur le paquet installé :</p>
+<div class="wrap"><table>
+<tr><th>Permission</th><th>Origine</th><th>À quoi elle sert</th></tr>
+<tr><td><code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code></td><td>Réseau local, AdMob, Play Billing</td><td>partage choisi entre appareils, annonces et vérification de l’achat</td></tr>
+<tr><td><code>AD_ID</code>, <code>ACCESS_ADSERVICES_*</code></td><td>AdMob</td><td>lire l&#x27;identifiant publicitaire, mesurer</td></tr>
+<tr><td><code>BILLING</code></td><td>Play Billing</td><td>abonnements et restauration d’un éventuel ancien achat</td></tr>
+<tr><td><code>WAKE_LOCK</code>, <code>FOREGROUND_SERVICE</code></td><td>AdMob</td><td>fonctionnement interne du module publicitaire</td></tr>
+<tr><td><code>CAMERA</code></td><td>Scan QR</td><td>caméra demandée au moment d’un scan ; les reçus peuvent aussi être sélectionnés ou photographiés via Android</td></tr>
+<tr><td><code>POST_NOTIFICATIONS</code></td><td>Rappels budgétaires</td><td>permission facultative pour les notifications sur Android 13 et versions ultérieures</td></tr>
+</table></div>
+<p>La caméra et les notifications peuvent faire l’objet d’une demande d’autorisation Android. Le refus empêche la fonction concernée, sans empêcher la saisie manuelle. Monetio ne demande pas l’accès au micro, aux contacts ni à la localisation GPS. Les fichiers sont sélectionnés via les mécanismes Android, sans accès général au stockage partagé.</p>
+<p>Le verrouillage biométrique et le code PIN Monetio sont des protections locales optionnelles. Ils ne donnent à Monetio ni accès à vos empreintes ni accès au code de déverrouillage Android : l&#x27;authentification est réalisée par Android, et le PIN Monetio est conservé sous forme dérivée sur l&#x27;appareil. Ces réglages ne sont pas inclus dans un export financier.</p>
+<h2>Transfert vers un autre appareil</h2>
+<p>La sauvegarde Android ne transporte pas les données financières Monetio.</p>
+<p><strong>L&#x27;export chiffré</strong> est la voie prévue pour changer d&#x27;appareil : vous choisissez un mot de passe, l&#x27;application produit un fichier chiffré (AES-256-GCM), puis vous le déplacez comme vous l&#x27;entendez — par exemple vers Google Drive via le sélecteur Android — et vous l&#x27;importez sur l&#x27;autre appareil. Ce fichier ne transite pas par un serveur Monetio. Les exports JSON en clair et CSV existent aussi pour les usages compatibles, mais ils ne sont pas protégés et l’application vous en avertit avant de les produire ou partager. Les rapports PDF partagés ne sont pas chiffrés non plus.</p>
+<h2>Suppression des données</h2>
+<p><strong>Dans l&#x27;application</strong> : Réglages → « Effacer toutes les données ». La suppression est immédiate et irréversible.</p>
+<p><strong>Par désinstallation</strong> : les fichiers privés de l’application sont supprimés. Cela ne supprime pas les copies exportées ni les données présentes sur les autres appareils ayant participé à un partage.</p>
+<p>Comme les coffres financiers sont exclus de la sauvegarde Android, aucune copie de votre historique financier n&#x27;est créée automatiquement dans votre compte Google. Si vous avez volontairement enregistré un export sur Google Drive, supprimez-le depuis Drive lorsque vous ne souhaitez plus le conserver.</p>
+<p>Pour l&#x27;identifiant publicitaire, la suppression se fait côté Android : réglages de l&#x27;appareil → Confidentialité → Annonces.</p>
+<h2>Vos droits (RGPD)</h2>
+<p>Le RGPD s&#x27;applique pleinement.</p>
+<p><strong>Vos données financières</strong> : Monetio ne les collecte pas sur un serveur de l’éditeur. Si vous nous envoyez volontairement un rapport ou une pièce jointe au support, les informations ainsi communiquées sont utilisées pour traiter votre demande. Les droits d&#x27;accès, de rectification, d&#x27;effacement et de portabilité s&#x27;exercent donc directement dans l&#x27;application — consultation, modification, export JSON/CSV, effacement complet.</p>
+<p><strong>Les données publicitaires</strong> : votre consentement est recueilli avant le premier affichage et peut être retiré à tout moment (Réglages → Confidentialité publicitaire). Le responsable de ce traitement est Google ; sa politique s&#x27;applique à ces données, en complément de celle-ci.</p>
+<p>Pour toute question : <strong>contact.salamandrestudio+monetio@gmail.com</strong>.</p>
+<h2>Mineurs</h2>
+<p>Monetio ne s&#x27;adresse pas aux enfants de moins de 13 ans. L&#x27;application n&#x27;est pas inscrite au programme « Familles » de Google Play. La cible d’âge et les déclarations Play Console doivent correspondre à ce public lors de la publication.</p>
+<h2>Modifications</h2>
+<p>Toute évolution de cette politique sera publiée à cette adresse et signalée dans les notes de version de l&#x27;application.</p>
+</main>
+</body>
+</html>
